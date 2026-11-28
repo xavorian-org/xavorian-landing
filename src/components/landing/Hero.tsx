@@ -31,8 +31,8 @@ const TRUST_METRICS = [
     detail: 'Free to browse, inspect records, and contact sellers',
   },
   {
-    term: '3% Protection',
-    detail: 'Bank-Name-Match via Paystack and optional milestone hold',
+    term: 'Bank-Name Match',
+    detail: 'Recipient name checks on supported Paystack payments',
   },
 ];
 

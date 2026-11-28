@@ -422,7 +422,7 @@ export default function HowItWorksPage() {
             </h2>
             <p className="mx-auto mt-4 max-w-xl text-pretty text-sm leading-relaxed text-white/70 sm:text-base">
               Xavorian is officially live across Nigeria. Explore verified homes, land and commercial properties
-              with fraud-proof verification and escrow protection.
+              and review the available verification details before making a decision.
             </p>
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <Link
@@ -433,7 +433,7 @@ export default function HowItWorksPage() {
                 <ArrowRight className="h-4 w-4 transition-transform group-hover:translate-x-0.5" />
               </Link>
               <span className="text-[11px] text-white/50">
-                100% verified listings. Multi-layer verification. Escrow-protected transactions.
+                100% verified listings. Multi-layer verification.
               </span>
             </div>
           </div>

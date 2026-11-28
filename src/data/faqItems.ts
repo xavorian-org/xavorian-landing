@@ -17,16 +17,16 @@ export const FAQS: readonly FaqEntry[] = [
     a: 'Under the Bank-Name-Match Rule, every linked payout bank account is verified through NIBSS and Paystack to confirm its registered name matches the lister’s verified legal identity or verified CAC corporate brokerage. This blocks third-party caretaker, secretary, or unrelated account switches.',
   },
   {
-    q: 'How do payments and optional 3% transaction protection work?',
-    a: 'Payments route through CBN-licensed payment rails via Paystack under the Bank-Name-Match Rule. Buyers seeking milestone hold protection during physical inspections and state land registry searches (such as Lagos Lands Bureau e-GIS, AGIS Abuja, or EDOGIS) can opt into 3% transaction protection through licensed payment infrastructure. Xavorian is a technology marketplace, not a bank.',
+    q: 'How do payments work?',
+    a: 'Payments route through CBN-licensed payment rails via Paystack under the Bank-Name-Match Rule. Xavorian does not hold customer funds. Arrange inspections and independent legal checks before paying.',
   },
   {
     q: 'How much does Xavorian cost for buyers, renters, and agents?',
-    a: 'Browsing, filtering, contacting verified listers, and receiving Tuesday and Thursday property match emails are completely free (₦0) for buyers and tenants. Real estate agents and landlords register free and complete the four verification gates before publishing; optional promotion tiers and optional 3% transaction protection fees are disclosed before any user opts in.',
+    a: 'Browsing, filtering, contacting verified listers, and receiving Tuesday and Thursday property match emails are completely free (₦0) for buyers and tenants. Real estate agents and landlords register free and complete the four verification gates before publishing; optional promotion fees are disclosed before any user opts in.',
   },
   {
     q: 'How can Nigerians in the diaspora buy property safely with Xavorian?',
-    a: 'Nigerians in the UK, US, Canada, and Europe use Xavorian to browse 4-gate verified inventory, review screened title types upfront, confirm that payout bank accounts match verified legal seller identities, and combine optional 3% transaction protection with an independent Nigerian property lawyer and licensed surveyor.',
+    a: 'Nigerians in the UK, US, Canada, and Europe use Xavorian to browse 4-gate verified inventory, review screened title types upfront, confirm that payout bank accounts match verified legal seller identities, and work with an independent Nigerian property lawyer and licensed surveyor.',
   },
   {
     q: 'How does Xavorian differ from traditional Nigerian property websites?',

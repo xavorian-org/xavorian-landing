@@ -63,8 +63,8 @@ export const Footer = () => {
             </Link>
 
             <p className="mt-4 max-w-sm text-[13.5px] leading-[1.65] text-[#52525B]">
-              Nigeria&apos;s trust layer for real estate. Four pre-publication verification gates,
-              Bank-Name-Match payouts via CBN-licensed payment rails, and optional 3% transaction protection
+              Nigeria&apos;s trust layer for real estate. Four pre-publication verification gates and
+              Bank-Name-Match payouts via CBN-licensed payment rails
               across all 36 states and Abuja FCT.
             </p>
 
