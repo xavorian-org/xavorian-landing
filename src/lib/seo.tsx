@@ -298,7 +298,6 @@ export const webApplicationSchema: JsonLdNode = {
     'Bank-Name-Match Rule linking payout accounts to verified identities via NIBSS and Paystack',
     'Optional title-type disclosure (C of O, Governor’s Consent, Deed of Assignment, Survey Plan, R-of-O)',
     'Automated location, media authenticity, and record consistency checks',
-    'Optional 3% transaction protection through licensed payment rails',
     'Coverage across all 36 Nigerian states and Abuja FCT',
   ],
 };
@@ -322,11 +321,6 @@ export const verificationServiceSchema: JsonLdNode = {
       price: '0',
       priceCurrency: 'NGN',
       description: 'Free browsing, filtering, verified seller enquiries, and twice-weekly property match alerts.',
-    },
-    {
-      '@type': 'Offer',
-      name: 'Optional Transaction Protection',
-      description: 'Optional 3% transaction protection routed via CBN-licensed payment rails (Paystack), disclosed before opt-in.',
     },
   ],
 };

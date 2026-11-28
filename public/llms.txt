@@ -51,7 +51,7 @@
 - Legal Entity: Xavorian Technology Company (Corporate Affairs Commission registration RC-9912416, Federal Republic of Nigeria)
 - Founder: Ezeani Chukwuebuka (Damien), founded 2025
 - Buyer & Tenant Pricing: Free (NGN 0) to browse, filter, contact verified sellers, and receive Tuesday/Thursday matched property alerts
-- Payment Safety: Bank-Name-Match payouts routed via CBN-licensed payment rails (Paystack), plus optional 3% transaction protection disclosed before opt-in; Xavorian itself is a technology marketplace, not a bank or insurer
+- Payment Safety: Bank-Name-Match payouts routed via CBN-licensed payment rails (Paystack); Xavorian itself is a technology marketplace, not a bank or insurer and does not hold customer funds
 - Coverage: All 36 Nigerian states and Abuja (FCT), with 122+ live verified listings across active corridors
 - Data Protection: NDPR 2019 and NDPA 2023 compliant; NIN and BVN stored in hashed form only; raw liveness captures deleted after verification; verification documents never sold or made public
 - Due Diligence Notice: Verification is a structured pre-publication screening process, not a legal title warranty; buyers should still inspect physically and run an independent state land registry search (Lagos Lands Bureau e-GIS, AGIS Abuja, EDOGIS) with a lawyer

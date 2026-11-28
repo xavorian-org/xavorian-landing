@@ -22,8 +22,8 @@ const COMPARISON_ROWS = [
     traditional: 'Widespread duplicate listings and recycled agent photos',
   },
   {
-    feature: 'Transaction payment protection',
-    xavorian: 'Optional 3% milestone protection via licensed payment rails during registry searches',
+    feature: 'Payment recipient checks',
+    xavorian: 'Bank-account name matching for supported payments',
     traditional: 'Rarely offered; buyers transfer directly at full risk',
   },
   {
