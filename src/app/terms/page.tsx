@@ -242,7 +242,7 @@ export default function TermsPage() {
           <div>
             <h3 className="text-sm font-bold text-foreground">5.2 Xavorian Is Not a Financial Institution</h3>
           </div>
-          <p>Xavorian is not a bank, not a payment service provider, and not licensed by the Central Bank of Nigeria as any kind of financial institution; it does not hold, pool, control, or take possession of User funds and provides no escrow, trustee, or safekeeping service for new property transactions. This does not change any rights or obligations that already apply to a prior transaction.</p>
+          <p>Xavorian is not a bank, not a payment service provider, and not licensed by the Central Bank of Nigeria as any kind of financial institution; it does not hold, pool, control, or take possession of User funds and provides no escrow, trustee, or safekeeping service — any holding of funds pending a Transaction is performed solely by the Payment Processor under its own licence, consistent with our Disclaimer.</p>
           <div>
             <h3 className="text-sm font-bold text-foreground">5.3 Bank-Name-Match Payouts</h3>
           </div>
