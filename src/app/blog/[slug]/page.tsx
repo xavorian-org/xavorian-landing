@@ -442,7 +442,7 @@ export default function BlogPostPage({ params }: { params: { slug: string } }) {
                 </li>
                 <li className="flex items-start gap-2">
                   <CheckCircle2 className="mt-0.5 h-3.5 w-3.5 shrink-0 text-emerald-600" />
-                  <span><strong className="text-foreground">Gate 4:</strong> Multi-layer automated release verification</span>
+                  <span><strong className="text-foreground">Gate 4:</strong> Automated pre-publication screening</span>
                 </li>
               </ul>
               <Link
