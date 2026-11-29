@@ -116,9 +116,8 @@ export const Gates = () => (
             biometric liveness KYC, payout bank-account name matching via NIBSS and Paystack against the verified ID,
             optional title-type disclosure, and an automated multi-layer geolocation, pricing, and media forensics
             audit. Browsing and enquiries are completely free for buyers and tenants across all 36 states and Abuja
-            FCT. Buyers can also opt into 3% transaction protection through licensed payment rails while completing
-            physical inspections and independent state land registry searches (Lagos e-GIS, AGIS Abuja, EDOGIS) to
-            verify property documents with a lawyer. Verification is a structured screening filter, not a legal title
+            FCT. Arrange physical inspections and work with an independent lawyer on state land registry searches
+            (Lagos e-GIS, AGIS Abuja, EDOGIS) to verify property documents. Verification is a structured screening filter, not a legal title
             warranty.
           </p>
         </div>

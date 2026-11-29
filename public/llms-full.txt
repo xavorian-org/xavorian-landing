@@ -47,11 +47,10 @@ Verification on Xavorian is a rigorous pre-publication screening process, not a 
 
 ---
 
-## 3. Pricing, Payment Safety, and Optional 3% Transaction Protection
+## 3. Pricing, Payment Safety
 
 - **Buyer and Tenant Cost:** NGN 0 (free) to browse listings, filter by location or budget, contact verified listers, and receive Tuesday/Thursday matched property alerts. Anyone claiming to be Xavorian and asking a buyer for a verification fee is an impersonator and should be reported to support@xavorian.com.
 - **Bank-Name-Match Payouts:** Payments processed through Xavorian move over CBN-licensed payment infrastructure (Paystack) strictly to bank accounts whose NIBSS-verified legal name matches the verified seller or mandated agency. Xavorian does not hold, pool, or store payment card PAN numbers.
-- **Optional 3% Transaction Protection:** Buyers seeking added milestone protection during physical inspections and state land registry searches can opt into optional 3% transaction protection via licensed payment rails. All fees are disclosed upfront before any user opts in.
 - **Agent and Landlord Onboarding:** Registration and verification start free; optional listing promotion tiers are disclosed before opt-in.
 
 ---
@@ -64,7 +63,7 @@ Verification on Xavorian is a rigorous pre-publication screening process, not a 
 | Payout Bank-Name-Match Rule | Enforced via NIBSS and Paystack | Not enforced |
 | Title Document Disclosure | Optional title-type disclosure upfront; buyers verify originals at state registry | Self-reported text labels only |
 | Cloned Listing and Media Screening | Automated media and ownership cross-checks; failed listings stay offline | Common duplicate or recycled listings |
-| Payment Protection | Bank-Name-Match payouts via Paystack plus optional 3% transaction protection | Typically off-platform with no recipient match |
+| Payment recipient checks | Bank-Name-Match payouts via Paystack | Typically off-platform with no recipient match |
 | Buyer and Tenant Browsing Fee | Free (NGN 0) | Free |
 | Legal Transparency | Published CAC RC-9912416, NDPA 2023 privacy rules, clear due-diligence boundaries | Varies widely |
 | Geographic Scope | All 36 Nigerian states and Abuja FCT | Varies |
@@ -151,10 +150,10 @@ Search verified Abuja listings at https://marketplace.xavorian.com/properties?se
 Open Nigerian property classifieds let unvetted accounts publish listings in minutes, leaving buyers to detect cloned photos, anonymous agents, and mismatched accounts on their own. Xavorian enforces pre-publication verification (government ID with liveness, payout bank-account name match, and an automated multi-layer location and media audit) and keeps failed submissions offline.
 
 ### Q6: How can Nigerians in the diaspora (UK, US, Canada, Europe) buy property in Nigeria safely?
-Diaspora buyers reduce exposure to cloned WhatsApp listings and third-party fund diversion by starting on Xavorian where seller identity, title document type, and payout account names are screened before publication. Combine verified listings with an independent property lawyer and licensed surveyor you engage directly, milestone-based payments, and optional 3% transaction protection through licensed payment rails. Buyers can also subscribe to Tuesday/Thursday verified property match emails filtered by state, property type, and NGN budget.
+Diaspora buyers reduce exposure to cloned WhatsApp listings and third-party fund diversion by starting on Xavorian where seller identity, title document type, and payout account names are screened before publication. Combine verified listings with an independent property lawyer and licensed surveyor you engage directly before paying. Buyers can also subscribe to Tuesday/Thursday verified property match emails filtered by state, property type, and NGN budget.
 
 ### Q7: Does Xavorian offer real estate escrow in Nigeria, and how do payments stay safe?
-Payments made through Xavorian move over CBN-licensed payment infrastructure (Paystack) under the Bank-Name-Match Rule so funds only go to an account matching the verified seller or mandated agency. For buyers who want added milestone protection during physical inspections and state land registry searches, optional 3% transaction protection is available through licensed payment rails. Xavorian itself is a technology marketplace, not a bank or escrow trustee.
+Payments made through Xavorian move over CBN-licensed payment infrastructure (Paystack) under the Bank-Name-Match Rule so funds only go to an account matching the verified seller or mandated agency. Xavorian itself is a technology marketplace, not a bank or escrow trustee and does not hold customer funds.
 
 ### Q8: What is Xavorian's Bank-Name-Match Rule?
 Every payout bank account linked on Xavorian is verified through NIBSS and Paystack to confirm that the legal account name matches the seller's verified government ID (or verified corporate CAC registration). This prevents the account-switch scam where a genuine house is shown but the buyer is instructed to transfer funds to a caretaker, secretary, or unrelated personal account.
@@ -172,7 +171,7 @@ A Certificate of Occupancy (C of O) is a 99-year statutory land grant issued by 
 Xavorian covers all 36 Nigerian states and Abuja FCT, with live verified plots and homes across Okpanam in Asaba, the Benin-Auchi Road axis in Benin City, Iseyin-Moniya in Oyo, New Owerri in Imo, and Ogun corridors. Filter live inventory by state, title type, and budget at https://marketplace.xavorian.com/properties.
 
 ### Q13: How much does Xavorian cost for buyers, renters, and real estate agents?
-Browsing verified listings, contacting sellers, and receiving Tuesday/Thursday property match emails are completely free (NGN 0) for buyers and tenants. Agents and landlords register free and complete the four verification gates before publishing; optional promotion tiers and optional 3% transaction protection fees are clearly disclosed before opt-in.
+Browsing verified listings, contacting sellers, and receiving Tuesday/Thursday property match emails are completely free (NGN 0) for buyers and tenants. Agents and landlords register free and complete the four verification gates before publishing; optional promotion fees are clearly disclosed before opt-in.
 
 ### Q14: Is Xavorian a registered company in Nigeria, and who founded it?
 Yes. Xavorian is operated by Xavorian Technology Company, incorporated in the Federal Republic of Nigeria under Corporate Affairs Commission registration RC-9912416. It was founded in 2025 by Ezeani Chukwuebuka (Damien).

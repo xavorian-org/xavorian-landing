@@ -34,9 +34,9 @@ const FRAUD_PATTERNS = [
     name: 'Double sales and off-record diversion',
     description:
       'The same plot sold to multiple buyers simultaneously, or diaspora funds diverted by unverified intermediaries.',
-    gateTag: 'Mitigated by KYC + Optional 3% Protection',
+    gateTag: 'Mitigated by identity and bank-name checks',
     countermeasure:
-      'Verified seller identities plus optional 3% transaction protection through licensed payment rails give buyers a milestone window to complete physical inspections and independent state registry searches.',
+      'Review the seller identity and bank-name match. Still complete physical inspections and independent state registry searches before paying.',
   },
 ] as const;
 

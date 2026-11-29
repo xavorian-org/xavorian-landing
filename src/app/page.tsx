@@ -46,7 +46,6 @@ export const metadata: Metadata = {
     'houses for sale in Abuja',
     'apartments for rent in Nigeria',
     'land for sale in Nigeria with C of O',
-    'real estate escrow Nigeria',
     'Bank-Name-Match real estate Nigeria',
     'scam-free real estate Nigeria',
     'buy property in Nigeria from diaspora',
@@ -105,7 +104,7 @@ const webPageSchema = buildWebPageSchema({
   id: SCHEMA_IDS.webpage,
   name: 'Verified Properties for Sale & Rent in Nigeria | Xavorian',
   description:
-    'Nigeria’s verified real estate marketplace operated by Xavorian Technology Company (CAC RC-9912416), featuring 4-gate pre-publication verification, Bank-Name-Match payouts via Paystack, and optional 3% transaction protection across all 36 states and Abuja FCT.',
+    'Nigeria’s verified real estate marketplace operated by Xavorian Technology Company (CAC RC-9912416), featuring 4-gate pre-publication verification and Bank-Name-Match payouts via Paystack across all 36 states and Abuja FCT.',
   datePublished: '2025-06-01',
   dateModified: LAST_UPDATED_ISO,
   speakableSelectors: ['.aeo-summary', '.aeo-passage'],

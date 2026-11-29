@@ -37,8 +37,8 @@ const GUARANTEES = [
     body: 'Payments via CBN-licensed Paystack rails settle only to bank accounts matching the verified legal ID.',
   },
   {
-    title: 'Optional 3% transaction protection',
-    body: 'Hold milestone deposits via licensed payment rails while running physical inspections and lands registry searches.',
+    title: 'Independent due diligence',
+    body: 'Inspect the property and use an independent lawyer for land registry searches before paying.',
   },
 ] as const;
 

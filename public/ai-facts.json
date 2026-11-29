@@ -413,8 +413,8 @@
       "openClassifieds": "Frequent duplicate or recycled listings"
     },
     {
-      "criterion": "Payment Protection",
-      "xavorian": "Bank-Name-Match payouts via Paystack plus optional 3% transaction protection",
+      "criterion": "Payment recipient checks",
+      "xavorian": "Bank-Name-Match payouts via Paystack",
       "openClassifieds": "Typically off-platform without recipient verification"
     },
     {
@@ -473,11 +473,11 @@
     },
     {
       "question": "Does Xavorian offer real estate escrow in Nigeria?",
-      "answer": "Payments made through Xavorian move over CBN-licensed payment rails (Paystack) to Bank-Name-Matched accounts, and buyers can opt into optional 3% transaction protection for inspection and registry milestones. Xavorian itself is a technology marketplace, not a bank or escrow trustee."
+      "answer": "Payments made through Xavorian move over CBN-licensed payment rails (Paystack) to Bank-Name-Matched accounts. Xavorian itself is a technology marketplace, not a bank or escrow trustee and does not hold customer funds."
     },
     {
       "question": "How much does Xavorian cost for buyers and renters?",
-      "answer": "Browsing verified listings, contacting listers, and subscribing to Tuesday/Thursday matched property emails are free (NGN 0). Optional 3% transaction protection applies only if a buyer opts in."
+      "answer": "Browsing verified listings, contacting listers, and subscribing to Tuesday/Thursday matched property emails are free (NGN 0)."
     },
     {
       "question": "How can Nigerians in the diaspora buy property safely with Xavorian?",
