@@ -17,7 +17,7 @@ const sections = [
   { id: 'sec-5', label: '5. No Legal Advice' },
   { id: 'sec-6', label: '6. Property Listings Disclaimer' },
   { id: 'sec-7', label: '7. Chat & Fraud Prevention Red Flags' },
-  { id: 'sec-8', label: '8. Payment Disclaimer (Paystack, CBN-licensed)' },
+  { id: 'sec-8', label: '8. Property Payments' },
   { id: 'sec-9', label: '9. User Conduct & Prohibited Uses' },
   { id: 'sec-10', label: '10. Modifications & Legal Notices' },
 ];
@@ -240,13 +240,9 @@ export default function DisclaimerPage() {
             <h2 className="pt-4 text-base font-bold tracking-tight text-foreground">8. PAYMENT DISCLAIMER</h2>
 
             <div>
-              <h3 className="text-sm font-bold text-foreground">8.1 Payment Process via Paystack</h3>
+              <h3 className="text-sm font-bold text-foreground">8.1 Current Availability</h3>
               <p className="mt-2">
-                All payment transactions connected with the Platform are routed through Paystack (a Central Bank of
-                Nigeria licensed payment solution service provider) directly to verified bank accounts. Xavorian is a
-                neutral technology platform, not a bank, payment service provider, escrow agent, or financial
-                institution. Xavorian does not hold, pool, or take custody of User funds.
-              </p>
+                Xavorian does not currently collect, hold, or transfer property payments and does not offer escrow. References to third-party processors concern historical records or obligations and do not describe a currently offered property payment service.</p>
             </div>
 
             <div>
@@ -313,13 +309,13 @@ export default function DisclaimerPage() {
               </p>
               <p>
                 <strong className="font-semibold text-foreground">Legal &amp; Privacy Notices:</strong>{' '}
-                <span className="font-semibold text-foreground">legal@xavorian.com</span> |{' '}
+                <span className="font-semibold text-foreground">info@xavorian.com</span> |{' '}
                 <strong className="font-semibold text-foreground">Support:</strong>{' '}
-                <span className="font-semibold text-foreground">support@xavorian.com</span>
+                <span className="font-semibold text-foreground">info@xavorian.com</span>
               </p>
               <p>
                 <strong className="font-semibold text-foreground">Telephone / WhatsApp:</strong>{' '}
-                <span className="font-semibold text-foreground">+234 805 637 3583</span> |{' '}
+                <span className="font-semibold text-foreground">+234 902 094 3827</span> |{' '}
                 <strong className="font-semibold text-foreground">Website:</strong>{' '}
                 <span className="font-semibold text-foreground">https://xavorian.com</span>
               </p>
@@ -329,7 +325,7 @@ export default function DisclaimerPage() {
               </p>
               <p className="pt-1 text-xs">
                 For legal inquiries or statutory communications, contact the Xavorian Legal Office at{' '}
-                <span className="font-semibold text-foreground">legal@xavorian.com</span>.
+                <span className="font-semibold text-foreground">info@xavorian.com</span>.
               </p>
             </div>
           </section>

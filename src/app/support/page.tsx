@@ -57,7 +57,7 @@ const responseWindows = [
 
 const quickLinks = [
   { href: '/faq', title: 'FAQ', body: 'The ten questions everyone asks, answered plainly.' },
-  { href: '/how-it-works', title: 'How it works', body: 'The four verification gates, step by step.' },
+  { href: '/how-it-works', title: 'How it works', body: 'See the steps for searching, viewing and checking a property.' },
   { href: '/guides', title: 'Guides', body: 'Deep reads on documents, fees and buying safely.' },
 ];
 

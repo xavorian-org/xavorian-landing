@@ -26,7 +26,7 @@ const FILTERS: { id: FilterId; label: string }[] = [
 ];
 
 const formatSpecLine = (prop: FeaturedPropertyItem): string => {
-  const docLabel = prop.shortTitle || prop.titleType || 'Verified Title';
+  const docLabel = prop.shortTitle || prop.titleType || 'Title not disclosed';
   if (prop.bedrooms !== null) {
     return `${prop.bedrooms} Beds · ${docLabel}`;
   }
@@ -51,22 +51,20 @@ export const FeaturedListings = () => {
         <div className="flex flex-col gap-6 border-b border-[#E4E1D6] pb-8 md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
             <p className="text-[11px] font-semibold uppercase tracking-[0.16em] text-[#75736B]">
-              Live Verified Inventory
+              Featured properties
             </p>
             <h2 className="mt-3 font-serif text-[2rem] font-normal not-italic leading-[1.08] tracking-[-0.018em] text-[#141414] sm:text-[2.5rem] lg:text-[3rem]">
-              Real properties, checked before they reach your screen.
+              Explore selected properties and their asking prices.
             </h2>
             <p className="mt-3 max-w-[58ch] text-[15px] leading-[1.65] text-[#52525B]">
-              Every property below is live on{' '}
-              <strong className="font-semibold text-[#141414]">marketplace.xavorian.com</strong> and has
-              cleared seller identity KYC, bank-account name matching, and automated document checks.
+              Compare the advertised price, location, and seller-disclosed title information. Confirm current availability and title independently.
             </p>
           </div>
 
           {/* Segmented Filter Tray */}
           <div
             role="tablist"
-            aria-label="Filter verified properties"
+            aria-label="Filter featured properties"
             className="inline-flex w-fit flex-wrap gap-1 rounded-lg border border-[#E4E1D6] bg-[#F3F1E9] p-1"
           >
             {FILTERS.map((f) => {
@@ -105,7 +103,7 @@ export const FeaturedListings = () => {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={prop.image}
-                  alt={`${prop.title} in ${prop.city}, ${prop.state} (${prop.priceFormatted}), verified property on Xavorian`}
+                  alt={`${prop.title} in ${prop.city}, ${prop.state} (${prop.priceFormatted}), listed on Xavorian`}
                   width={640}
                   height={480}
                   loading="lazy"
@@ -156,15 +154,13 @@ export const FeaturedListings = () => {
         <div className="mt-14 flex flex-col items-start justify-between gap-4 border-t border-[#E4E1D6] pt-8 sm:flex-row sm:items-center">
           <p className="text-[14px] text-[#52525B]">
             Showing <strong className="font-semibold tabular-nums text-[#141414]">{items.length}</strong>{' '}
-            curated listings from{' '}
-            <strong className="font-semibold tabular-nums text-[#141414]">122+ live verified homes</strong>,
-            rentals, and titled plots on Xavorian.
+            featured listings on Xavorian.
           </p>
           <Link
             href={MARKETPLACE_URL}
             className="pressable inline-flex items-center gap-2 rounded-lg border border-[#141414] px-5 py-2.5 text-[13px] font-semibold text-[#141414] transition-colors hover:bg-[#141414] hover:text-[#FCFBF7]"
           >
-            Browse all verified listings
+            Browse all listings
             <ArrowUpRight className="size-3.5" aria-hidden="true" />
           </Link>
         </div>

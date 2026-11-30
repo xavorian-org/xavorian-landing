@@ -37,7 +37,7 @@ const groups: { title: string; items: FaqItem[] }[] = [
       },
       {
         q: 'What does Xavorian cost for buyers?',
-        a: 'Browsing and enquiring on verified listings is free for property seekers. Verification is the price sellers and agents pay to be listed. If anyone claiming to be Xavorian ever asks a buyer for a verification fee, do not pay, and report them to support@xavorian.com.',
+        a: 'Browsing listings is free for property seekers. If anyone claiming to be Xavorian ever asks a buyer for a verification fee, do not pay, and report them to info@xavorian.com.',
         link: { href: '/support', label: 'Reach support' },
       },
     ],
@@ -47,16 +47,16 @@ const groups: { title: string; items: FaqItem[] }[] = [
     items: [
       {
         q: 'What does verification actually include?',
-        a: 'Pre-publication checks include a government ID with a live biometric liveness check, a bank-account name match, optional title-type disclosure (Xavorian does not check or certify title documents), and an automated multi-layer location, pricing, and media audit before anything goes live. A listing that fails a check is not published.',
-        link: { href: '/how-it-works', label: 'See the gates in detail' },
+        a: 'Account checks are separate from the property itself. Seller-disclosed title details are not legal verification. Inspect the property and check its documents independently.',
+        link: { href: '/how-it-works', label: 'Read the viewing checklist' },
       },
       {
         q: 'What happens when a listing fails a gate?',
-        a: 'It stays offline. The seller is told what failed and can correct it and resubmit, or ask for a human review. Listings that keep failing may be permanently removed, and accounts that repeatedly submit false documents may be closed.',
+        a: 'Contact support if your listing is not published or you need help correcting details.',
       },
       {
         q: 'How do payments work on Xavorian?',
-        a: 'Payments made through Xavorian move through our payment partner, Paystack (a Central Bank of Nigeria licensed payment provider), to the verified seller’s bank account. The receiving account name must match the verified identity on the listing. Xavorian is not a bank or escrow service and does not hold, pool, or reroute your money. If the account name does not match the verified identity, stop and walk away.',
+        a: 'Xavorian does not collect, hold, or transfer property payments and does not offer escrow. Verify the property, title and intended recipient independently before paying.',
       },
       {
         q: 'Can Xavorian be held legally liable if a scam occurs?',
@@ -75,12 +75,12 @@ const groups: { title: string; items: FaqItem[] }[] = [
     items: [
       {
         q: 'I am an agent. How do I join, and what does it cost?',
-        a: 'Create an account on the marketplace to start agent onboarding. Verification includes ID and liveness checks, bank matching, and automated location and media screening before listings can go live. Review the marketplace for current agent requirements and pricing.',
+        a: 'Contact Xavorian for current agent onboarding and listing requirements.',
         link: { href: '/agents', label: 'The agent playbook' },
       },
       {
         q: 'How do verified agents benefit on Xavorian?',
-        a: 'Verified agents receive the verified badge and elevated listing placement. Many buyers prefer to deal with verified agents whose identity and bank details are verified.',
+        a: 'An agent account badge is not an endorsement or title certification.',
       },
     ],
   },
@@ -89,7 +89,7 @@ const groups: { title: string; items: FaqItem[] }[] = [
     items: [
       {
         q: 'How do I reach support at Xavorian?',
-        a: 'Email support@xavorian.com for help, hello@xavorian.com for general enquiries, legal@xavorian.com for legal matters, or message us on WhatsApp (+234 805 637 3583). We aim to reply within one working day, often faster.',
+        a: 'Email info@xavorian.com or message us on WhatsApp (+234 902 094 3827). We aim to reply within one working day, often faster.',
         link: { href: '/contact', label: 'All contact options' },
       },
       {
@@ -140,9 +140,9 @@ export default function FaqPage() {
               conflicts with the Terms of Service, the Terms of Service prevail.
             </p>
             <p className="mt-2 text-xs">
-              For more help, reach our team on WhatsApp (<span className="font-medium text-foreground">+234 805 637 3583</span>) or by email (
-              <a href="mailto:support@xavorian.com" className="font-medium text-foreground underline">
-                support@xavorian.com
+              For more help, reach our team on WhatsApp (<span className="font-medium text-foreground">+234 902 094 3827</span>) or by email (
+              <a href="mailto:info@xavorian.com" className="font-medium text-foreground underline">
+                info@xavorian.com
               </a>
               ).
             </p>
@@ -199,13 +199,13 @@ export default function FaqPage() {
             </p>
             <p>
               <strong className="font-semibold text-foreground">Legal &amp; Privacy Notices:</strong>{' '}
-              <span className="font-semibold text-foreground">legal@xavorian.com</span> |{' '}
+              <span className="font-semibold text-foreground">info@xavorian.com</span> |{' '}
               <strong className="font-semibold text-foreground">Support:</strong>{' '}
-              <span className="font-semibold text-foreground">support@xavorian.com</span>
+              <span className="font-semibold text-foreground">info@xavorian.com</span>
             </p>
             <p>
               <strong className="font-semibold text-foreground">Telephone / WhatsApp:</strong>{' '}
-              <span className="font-semibold text-foreground">+234 805 637 3583</span> |{' '}
+              <span className="font-semibold text-foreground">+234 902 094 3827</span> |{' '}
               <strong className="font-semibold text-foreground">Website:</strong>{' '}
               <span className="font-semibold text-foreground">https://xavorian.com</span>
             </p>

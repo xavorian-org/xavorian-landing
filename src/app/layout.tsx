@@ -32,7 +32,7 @@ const metadataBaseUrl = process.env.NEXT_PUBLIC_SITE_URL
 export const metadata: Metadata = {
   metadataBase: new URL(metadataBaseUrl),
   title: {
-    default: 'Verified Properties for Sale & Rent in Nigeria | Xavorian',
+    default: 'Properties for Sale & Rent in Nigeria | Xavorian',
     template: `%s | ${SITE_NAME}`,
   },
   description: DEFAULT_DESCRIPTION,
@@ -75,7 +75,7 @@ export const metadata: Metadata = {
         url: '/xavorian-estate-street.jpg',
         width: 960,
         height: 600,
-        alt: 'Xavorian: Verified Properties for Sale & Rent in Nigeria',
+        alt: 'Xavorian: Properties for Sale & Rent in Nigeria',
         type: 'image/jpeg',
       },
     ],

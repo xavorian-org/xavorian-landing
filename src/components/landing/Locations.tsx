@@ -94,7 +94,7 @@ export const Locations = () => (
             id="locations-heading"
             className="mt-4 font-serif text-[2rem] font-normal not-italic leading-[1.08] tracking-[-0.018em] text-[#141414] sm:text-[2.5rem] lg:text-[3rem]"
           >
-            Verified Nigerian real estate, city by city.
+            Explore Nigerian property listings, city by city.
           </h2>
           <p className="mt-3 text-[15px] leading-[1.65] text-[#52525B]">
             Select a corridor to filter pre-screened homes, rentals, and titled land on the live marketplace.

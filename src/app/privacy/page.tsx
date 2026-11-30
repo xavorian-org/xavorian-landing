@@ -65,7 +65,7 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong className="font-semibold text-foreground">No Card Data Storage:</strong>{' '}
-            Payment processing is handled by Paystack (CBN-licensed). Xavorian does not hold, process, or store debit/credit card numbers (PAN).
+            Xavorian does not currently collect, hold, or transfer property payments and does not offer escrow. References to third-party processors concern historical records or obligations and do not describe a currently offered property payment service.
           </li>
           <li>
             <strong className="font-semibold text-foreground">Hashed Identifiers:</strong>{' '}
@@ -81,7 +81,7 @@ export default function PrivacyPage() {
           </li>
           <li>
             <strong className="font-semibold text-foreground">Your Rights:</strong>{' '}
-            Access, rectification, erasure, restriction, portability and objection rights, exercisable free of charge via legal@xavorian.com, subject to legal limits.
+            Access, rectification, erasure, restriction, portability and objection rights, exercisable free of charge via info@xavorian.com, subject to legal limits.
           </li>
         </ul>
       </div>
@@ -112,16 +112,16 @@ export default function PrivacyPage() {
             <div className="max-w-md space-y-1 rounded-2xl border border-border bg-muted p-6 text-sm text-muted-foreground">
               <p className="font-bold text-foreground">Data Protection Office: Xavorian Technology Company</p>
               <p>
-                Email: <span className="font-semibold text-foreground">legal@xavorian.com</span>
+                Email: <span className="font-semibold text-foreground">info@xavorian.com</span>
               </p>
               <p>
-                Support: <span className="font-semibold text-foreground">support@xavorian.com</span>
+                Support: <span className="font-semibold text-foreground">info@xavorian.com</span>
               </p>
               <p>
                 Website: <span className="font-semibold text-foreground">xavorian.com</span>
               </p>
               <p>
-                Phone: <span className="font-semibold text-foreground">+234 805 637 3583</span>
+                Phone: <span className="font-semibold text-foreground">+234 902 094 3827</span>
               </p>
             </div>
             <p>
@@ -157,7 +157,7 @@ export default function PrivacyPage() {
             </p>
             <p>
               2.3. You may withdraw your consent at any time, free of charge, by emailing{' '}
-              <span className="font-semibold text-foreground">legal@xavorian.com</span> or by using the unsubscribe
+              <span className="font-semibold text-foreground">info@xavorian.com</span> or by using the unsubscribe
               link in any of our emails. Withdrawal of consent does not affect the lawfulness of processing carried
               out before the withdrawal. If you withdraw consent to email or waitlist processing, we will remove you from that list within thirty days. Where a different legal basis applies to a specific item of data,
               for example a legal retention obligation, withdrawal of consent ends the consent-based processing but
@@ -196,7 +196,7 @@ export default function PrivacyPage() {
                 liveness check or selfie capture used to confirm that the person presenting the document is its
                 genuine holder; your National Identification Number (NIN) or Bank Verification Number (BVN), which
                 we store only in hashed form; your bank account name and account number, used for name-match
-                verification and for payment facilitation through our payment partner, Paystack; property title
+                verification and for historical payment recordkeeping; property title
                 documents and supporting listing materials; messages exchanged through the in-platform chat;
                 offers, counter-offers, and transaction records; Paystack payment metadata such as transaction
                 references and payment status; device and usage logs; IP-based approximate location; and your
@@ -221,7 +221,7 @@ export default function PrivacyPage() {
                 When you verify your identity, our independent KYC verification providers confirm
                 identity data against official records and return to us only a verification result and a risk or
                 match score. We do not receive a copy of your full NIN or BVN record back from these providers. Our
-                payment partner, Paystack, returns payment confirmation data such as transaction references,
+                historical payment processor may have supplied payment confirmation data such as transaction references,
                 amounts, and payment status. We do not receive or store your card number (PAN); card data is
                 processed entirely within Paystack&apos;s own environment.
               </p>
@@ -302,7 +302,7 @@ export default function PrivacyPage() {
               <li>To respond to your enquiries and provide support (legitimate interest; contract).</li>
               <li>
                 To create and administer your account, publish and manage listings, process offers and
-                transactions, and facilitate payments with Paystack (contract).
+                transactions, and retain historical payment records where required (contract).
               </li>
               <li>
                 To verify the identity of users through our verification partners before they transact,
@@ -403,7 +403,7 @@ export default function PrivacyPage() {
             <p>
               8.2. Service providers acting as data processors. We share data with vendors that process it on our
               behalf and on our documented instructions, including identity verification providers (verification
-              result and risk score only), Paystack for payment facilitation, email, SMS, and push notification
+              result and risk score only), historical payment processors where necessary for recordkeeping, email, SMS, and push notification
               providers that deliver our communications, and hosting and cloud infrastructure providers that store
               and serve the Platform. Each processor is bound by a written contract to process data only as
               instructed, to keep it confidential, to apply appropriate security measures, and to delete or return
@@ -447,7 +447,7 @@ export default function PrivacyPage() {
             </p>
             <p>
               9.3. You may contact our Data Protection Office at{' '}
-              <span className="font-semibold text-foreground">legal@xavorian.com</span> to request information about
+              <span className="font-semibold text-foreground">info@xavorian.com</span> to request information about
               the safeguards applied to a specific transfer of your data.
             </p>
           </section>
@@ -648,7 +648,7 @@ export default function PrivacyPage() {
             </p>
             <p>
               14.3. If an automated indicator has affected you, you may contact{' '}
-              <span className="font-semibold text-foreground">legal@xavorian.com</span> to ask for human review, to
+              <span className="font-semibold text-foreground">info@xavorian.com</span> to ask for human review, to
               put forward your point of view, and to contest the outcome. We will have a person re-examine the matter
               and tell you the result.
             </p>
@@ -664,7 +664,7 @@ export default function PrivacyPage() {
               collect personal data from anyone under eighteen. If we discover that we have collected personal data
               from a person under eighteen, we will delete that data promptly. If you believe a minor has provided us
               with personal data, please contact{' '}
-              <span className="font-semibold text-foreground">legal@xavorian.com</span>.
+              <span className="font-semibold text-foreground">info@xavorian.com</span>.
             </p>
           </section>
 
@@ -691,9 +691,9 @@ export default function PrivacyPage() {
             </h2>
             <p>
               17.1. For all privacy-related questions, requests, or complaints, please contact our Data Protection
-              Office at <span className="font-semibold text-foreground">legal@xavorian.com</span>, by phone on{' '}
-              <span className="font-semibold text-foreground">+234 805 637 3583</span>, or through{' '}
-              <span className="font-semibold text-foreground">support@xavorian.com</span>.
+              Office at <span className="font-semibold text-foreground">info@xavorian.com</span>, by phone on{' '}
+              <span className="font-semibold text-foreground">+234 902 094 3827</span>, or through{' '}
+              <span className="font-semibold text-foreground">info@xavorian.com</span>.
             </p>
             <p>
               17.2. We will acknowledge your enquiry and respond within the timeframe described in Section 13. If you
@@ -715,7 +715,7 @@ export default function PrivacyPage() {
               </p>
               <p>
                 <strong className="font-semibold text-foreground">Designated Data Protection Office:</strong>{' '}
-                <span className="font-semibold text-foreground">legal@xavorian.com</span>
+                <span className="font-semibold text-foreground">info@xavorian.com</span>
               </p>
               <p>
                 <strong className="font-semibold text-foreground">Headquarters / Jurisdiction:</strong> Federal

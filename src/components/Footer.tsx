@@ -17,7 +17,7 @@ const CORRIDOR_LINKS = [
 
 const PLATFORM_LINKS = [
   { label: 'How verification works', to: '/how-it-works' },
-  { label: 'For verified agents', to: '/agents' },
+  { label: 'For agents', to: '/agents' },
   { label: 'About Xavorian', to: '/about' },
   { label: 'Our vision', to: '/vision' },
   { label: 'Contact us', to: '/contact' },
@@ -63,9 +63,7 @@ export const Footer = () => {
             </Link>
 
             <p className="mt-4 max-w-sm text-[13.5px] leading-[1.65] text-[#52525B]">
-              Nigeria&apos;s trust layer for real estate. Four pre-publication verification gates and
-              Bank-Name-Match payouts via CBN-licensed payment rails
-              across all 36 states and Abuja FCT.
+              Find Nigerian property listings, compare asking prices, and contact listers. Xavorian does not accept or hold property payments.
             </p>
 
             {/* Hairline Registration Stamp */}
@@ -213,7 +211,7 @@ export const Footer = () => {
             © {CURRENT_YEAR} Xavorian Technology Company (RC-9912416). All rights reserved.
           </p>
           <p>
-            Verification is a structured pre-publication process, not a legal title warranty. Updated November
+            Listing information does not certify legal title. Updated November
             2026.
           </p>
         </div>

@@ -12,7 +12,7 @@ export const DEFAULT_OG_IMAGE_HEIGHT = 600;
 export const DEFAULT_OG_IMAGE_TYPE = 'image/jpeg';
 
 export const DEFAULT_DESCRIPTION =
-  'Xavorian is Nigeria’s verified real estate marketplace. Browse pre-screened houses, apartments, land with C of O, and commercial properties across all 36 states and Abuja FCT with 4-gate verification, Bank-Name-Match payouts, and free browsing for buyers.';
+  'Browse houses, apartments, and land for sale or rent in Nigeria. Compare asking prices and contact listers on Xavorian.';
 
 /**
  * Builds a complete, canonical App Router Metadata object with large image previews,
@@ -181,7 +181,7 @@ export const organizationSchema: JsonLdNode = {
     caption: 'Residential estate street in Nigeria',
   },
   description:
-    'Xavorian is Nigeria’s verified real estate marketplace and pre-publication screening layer operated by Xavorian Technology Company (CAC RC-9912416). Every listing passes pre-publication verification: government ID with liveness KYC, payout bank-account name matching via NIBSS and Paystack, and an automated multi-layer location and media audit.',
+    'Browse houses, apartments, and land for sale or rent in Nigeria. Compare asking prices and contact listers on Xavorian.',
   slogan: "Nigeria's trust layer for real estate",
   identifier: {
     '@type': 'PropertyValue',
@@ -190,8 +190,8 @@ export const organizationSchema: JsonLdNode = {
   },
   foundingDate: '2025',
   founder: { '@id': SCHEMA_IDS.founder },
-  email: 'hello@xavorian.com',
-  telephone: '+2348056373583',
+  email: 'info@xavorian.com',
+  telephone: '+2349020943827',
   address: {
     '@type': 'PostalAddress',
     addressCountry: 'NG',
@@ -215,22 +215,22 @@ export const organizationSchema: JsonLdNode = {
   contactPoint: [
     {
       '@type': 'ContactPoint',
-      telephone: '+2348056373583',
-      email: 'support@xavorian.com',
+      telephone: '+2349020943827',
+      email: 'info@xavorian.com',
       contactType: 'customer support',
       areaServed: 'NG',
       availableLanguage: ['English'],
     },
     {
       '@type': 'ContactPoint',
-      email: 'hello@xavorian.com',
+      email: 'info@xavorian.com',
       contactType: 'sales',
       areaServed: 'NG',
       availableLanguage: ['English'],
     },
     {
       '@type': 'ContactPoint',
-      email: 'legal@xavorian.com',
+      email: 'info@xavorian.com',
       contactType: 'legal',
       areaServed: 'NG',
       availableLanguage: ['English'],
@@ -293,11 +293,7 @@ export const webApplicationSchema: JsonLdNode = {
   },
   provider: { '@id': SCHEMA_IDS.organization },
   featureList: [
-    'Four mandatory pre-publication property verification gates',
-    'Government ID and real-time biometric liveness KYC for sellers, landlords, and agents',
-    'Bank-Name-Match Rule linking payout accounts to verified identities via NIBSS and Paystack',
     'Optional title-type disclosure (C of O, Governor’s Consent, Deed of Assignment, Survey Plan, R-of-O)',
-    'Automated location, media authenticity, and record consistency checks',
     'Coverage across all 36 Nigerian states and Abuja FCT',
   ],
 };
@@ -306,21 +302,21 @@ export const verificationServiceSchema: JsonLdNode = {
   '@context': 'https://schema.org',
   '@type': 'Service',
   '@id': SCHEMA_IDS.verificationService,
-  name: 'Xavorian 4-Gate Property Listing Verification',
-  serviceType: 'Real Estate Listing Verification and Fraud Screening',
+  name: 'Xavorian Property Listings',
+  serviceType: 'Property listing discovery',
   provider: { '@id': SCHEMA_IDS.organization },
   areaServed: { '@type': 'Country', name: 'Nigeria' },
   termsOfService: `${BASE_URL}/terms`,
   url: `${BASE_URL}/how-it-works`,
   description:
-    'Pre-publication government ID and biometric liveness KYC, NIBSS and Paystack bank-account name matching, and automated multi-layer location and media auditing for Nigerian property sales and rentals. Xavorian does not check or certify property title documents; verification is a screening process and not a legal title warranty.',
+    'Browse houses, apartments, and land for sale or rent in Nigeria. Compare asking prices and contact listers on Xavorian.',
   offers: [
     {
       '@type': 'Offer',
       name: 'Buyer & Tenant Access',
       price: '0',
       priceCurrency: 'NGN',
-      description: 'Free browsing, filtering, verified seller enquiries, and twice-weekly property match alerts.',
+      description: 'Free browsing, filtering, lister enquiries, and twice-weekly property match alerts.',
     },
   ],
 };
@@ -432,10 +428,10 @@ export function buildRealEstateListingItemList(
   },
 ): JsonLdNode {
   const id = options?.id ?? SCHEMA_IDS.featuredListings;
-  const name = options?.name ?? 'Featured Verified Nigerian Properties on Xavorian';
+  const name = options?.name ?? 'Featured Nigerian Properties on Xavorian';
   const description =
     options?.description ??
-    'Live pre-screened Nigerian houses, duplexes, and titled land verified across Lagos, Abuja FCT, Imo, Delta, Edo, and Oyo.';
+    'Featured asking prices for homes and land in selected Nigerian markets.';
 
   return {
     '@context': 'https://schema.org',
