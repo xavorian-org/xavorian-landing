@@ -31,6 +31,7 @@ import {
   postHomes as homesIn,
   type BlogPost,
 } from '@/data/blog';
+import { getSupabasePublishedBlogPostBySlug } from '@/lib/publishedBlogsSync';
 import { BLOG_HOMES, type BlogHome } from '@/data/blogHomes';
 import { HomeShowcase } from '@/components/HomeShowcase';
 
@@ -43,7 +44,12 @@ export function generateStaticParams() {
   return BLOG_POSTS.map((post) => ({ slug: post.slug }));
 }
 
-const getPost = (slug: string): BlogPost | undefined => getReleasedPostBySlug(slug, new Date());
+const getPost = async (slug: string): Promise<BlogPost | undefined> => {
+  const staticPost = getReleasedPostBySlug(slug, new Date());
+  if (staticPost) return staticPost;
+  const dbPost = await getSupabasePublishedBlogPostBySlug(slug, new Date());
+  return dbPost ?? undefined;
+};
 
 /**
  * Smart recommendation engine:
@@ -120,8 +126,8 @@ function getSidebarHomes(post: BlogPost, inlineHomes: BlogHome[]): BlogHome[] {
 const formatDate = (date: string) =>
   new Date(date).toLocaleDateString('en-NG', { day: 'numeric', month: 'long', year: 'numeric' });
 
-export function generateMetadata({ params }: { params: { slug: string } }): Metadata {
-  const post = getPost(params.slug);
+export async function generateMetadata({ params }: { params: { slug: string } }): Promise<Metadata> {
+  const post = await getPost(params.slug);
   if (!post) notFound();
   return pageMetadata({
     title: post.title,
@@ -132,8 +138,8 @@ export function generateMetadata({ params }: { params: { slug: string } }): Meta
   });
 }
 
-export default function BlogPostPage({ params }: { params: { slug: string } }) {
-  const post = getPost(params.slug);
+export default async function BlogPostPage({ params }: { params: { slug: string } }) {
+  const post = await getPost(params.slug);
   if (!post) notFound();
 
   const url = `${BASE_URL}/blog/${post.slug}`;
