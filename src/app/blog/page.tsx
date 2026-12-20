@@ -10,7 +10,8 @@ import {
 import { JsonLd, pageMetadata, BASE_URL } from '@/lib/seo';
 import { MARKETPLACE_URL } from '@/data/site';
 import { PropertyMatchForm } from '@/components/PropertyMatchForm';
-import { getReleasedBlogPosts, isHousePhotoCover, postCover } from '@/data/blog';
+import { isHousePhotoCover, postCover } from '@/data/blog';
+import { getAllReleasedBlogPostsWithSupabase } from '@/lib/publishedBlogsSync';
 import { BlogCatalogClient, type BlogCardItem, type QuickCorridorItem } from '@/components/BlogCatalogClient';
 
 export const revalidate = 300;
@@ -34,8 +35,8 @@ const QUICK_LOCATIONS: QuickCorridorItem[] = [
   { label: 'Owerri (Imo)', href: `${MARKETPLACE_URL}/properties?state=Imo`, sub: 'New Owerri · World Bank · Irette' },
 ];
 
-export default function BlogIndexPage() {
-  const posts = getReleasedBlogPosts(new Date());
+export default async function BlogIndexPage() {
+  const posts = await getAllReleasedBlogPostsWithSupabase(new Date());
 
   const serializedPosts: BlogCardItem[] = posts.map((post) => {
     const cover = postCover(post);

@@ -1,12 +1,12 @@
 export const BRAND = {
   name: 'Xavorian',
   tagline: "Nigeria's trust layer for real estate",
-  email: 'hello@xavorian.com',
-  supportEmail: 'support@xavorian.com',
-  legalEmail: 'legal@xavorian.com',
-  phoneDisplay: '+234 805 637 3583',
-  phoneHref: '+2348056373583',
-  whatsapp: 'https://wa.me/2348056373583',
+  email: 'info@xavorian.com',
+  supportEmail: 'info@xavorian.com',
+  legalEmail: 'info@xavorian.com',
+  phoneDisplay: '+234 902 094 3827',
+  phoneHref: '+2349020943827',
+  whatsapp: 'https://wa.me/2349020943827',
   socials: [
     { label: 'Instagram', href: 'https://www.instagram.com/xavorianxyz' },
     { label: 'X (Twitter)', href: 'https://x.com/Xavorianxyz' },

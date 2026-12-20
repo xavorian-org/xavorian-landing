@@ -192,7 +192,7 @@ export default function TermsPage() {
           <div>
             <h3 className="text-sm font-bold text-foreground">3.4 Account Security</h3>
           </div>
-          <p>You are solely responsible for your login credentials and one-time passwords (OTPs) and for all activity under your account. Xavorian will never telephone, email, or message you to ask for your password, OTP, PIN, BVN, or NIN — any such request is impersonation; report it immediately to support@xavorian.com. Notify us without delay at support@xavorian.com or +234 805 637 3583 of any unauthorised account use; you remain responsible for account activity until we receive that notice and have reasonable opportunity to act. This does not apply to unauthorised use caused by Xavorian’s own failure to maintain reasonable security.</p>
+          <p>You are solely responsible for your login credentials and one-time passwords (OTPs) and for all activity under your account. Xavorian will never telephone, email, or message you to ask for your password, OTP, PIN, BVN, or NIN — any such request is impersonation; report it immediately to info@xavorian.com. Notify us without delay at info@xavorian.com or +234 902 094 3827 of any unauthorised account use; you remain responsible for account activity until we receive that notice and have reasonable opportunity to act. This does not apply to unauthorised use caused by Xavorian’s own failure to maintain reasonable security.</p>
           <div>
             <h3 className="text-sm font-bold text-foreground">3.5 Organisations</h3>
           </div>
@@ -238,7 +238,7 @@ export default function TermsPage() {
           <div>
             <h3 className="text-sm font-bold text-foreground">5.1 How Payments Move</h3>
           </div>
-          <p>Payments connected with the Platform move directly between Users through our third-party Payment Processor, Paystack, or another Central Bank of Nigeria licensed provider. Your payment relationship is with the Payment Processor and your counterparty — not with Xavorian.</p>
+          <p>Xavorian does not currently collect, hold, or transfer property payments and does not offer escrow. References to third-party processors concern historical records or obligations and do not describe a currently offered property payment service.</p>
           <div>
             <h3 className="text-sm font-bold text-foreground">5.2 Xavorian Is Not a Financial Institution</h3>
           </div>
@@ -246,7 +246,7 @@ export default function TermsPage() {
           <div>
             <h3 className="text-sm font-bold text-foreground">5.3 Bank-Name-Match Payouts</h3>
           </div>
-          <p>All payouts facilitated through the Platform go only to bank accounts whose account name matches the payee’s verified identity. You must never request, and must refuse, payment to any account not carrying the exact name of the verified counterparty. Xavorian may decline or delay facilitating any payout that fails the Bank-Name-Match Rule, and may ask the Payment Processor to reverse it where the Payment Processor’s terms permit, without liability except where required by law or caused by Xavorian’s own breach or negligence.</p>
+          <p>Historical payout terms may apply to records from when the feature was available. No payouts are currently facilitated. You must never request, and must refuse, payment to any account not carrying the exact name of the verified counterparty. Xavorian may decline or delay facilitating any payout that fails the Bank-Name-Match Rule, and may ask the Payment Processor to reverse it where the Payment Processor’s terms permit, without liability except where required by law or caused by Xavorian’s own breach or negligence.</p>
           <div>
             <h3 className="text-sm font-bold text-foreground">5.4 Processor Terms Apply</h3>
           </div>
@@ -277,7 +277,7 @@ export default function TermsPage() {
             <li>Pay only through Platform payment flows, and only to accounts passing the Bank-Name-Match Rule.</li>
             <li>Keep negotiations and communications on the Platform so a record exists.</li>
             <li>Keep complete evidence of every Transaction — receipts, messages, account-name confirmations, signed agreements.</li>
-            <li>Report suspected fraud or pressure tactics to support@xavorian.com immediately.</li>
+            <li>Report suspected fraud or pressure tactics to info@xavorian.com immediately.</li>
             <li>Protect your credentials, OTPs, and identity documents.</li>
           </ul>
           <div>
@@ -329,7 +329,7 @@ export default function TermsPage() {
           <div>
             <h3 className="text-sm font-bold text-foreground">7.6 Infringement Notices</h3>
           </div>
-          <p>To report content you believe infringes your copyright, trademark, or other intellectual property right, email legal@xavorian.com identifying: (a) the right claimed; (b) the content and its location on the Platform; (c) your contact details; (d) a good-faith statement that the use is unauthorised; and (e) a good-faith declaration that the notice is accurate and that you own or are authorised to act for the right. Xavorian may remove or disable the content and notify the posting User, who may send a reasoned counter-notice to the same address. Knowing misrepresentation in a notice or counter-notice breaches these Terms.</p>
+          <p>To report content you believe infringes your copyright, trademark, or other intellectual property right, email info@xavorian.com identifying: (a) the right claimed; (b) the content and its location on the Platform; (c) your contact details; (d) a good-faith statement that the use is unauthorised; and (e) a good-faith declaration that the notice is accurate and that you own or are authorised to act for the right. Xavorian may remove or disable the content and notify the posting User, who may send a reasoned counter-notice to the same address. Knowing misrepresentation in a notice or counter-notice breaches these Terms.</p>
         </section>
 
         {/* Section 8 */}
@@ -369,7 +369,7 @@ export default function TermsPage() {
           <div>
             <h3 className="text-sm font-bold text-foreground">9.1 Reporting</h3>
           </div>
-          <p>Report suspected fraud, impersonation, or criminal conduct in connection with Platform activity immediately to support@xavorian.com, with all available evidence. You should also report crime directly to the Nigeria Police Force or the EFCC.</p>
+          <p>Report suspected fraud, impersonation, or criminal conduct in connection with Platform activity immediately to info@xavorian.com, with all available evidence. You should also report crime directly to the Nigeria Police Force or the EFCC.</p>
           <div>
             <h3 className="text-sm font-bold text-foreground">9.2 Review and Investigation</h3>
           </div>
@@ -506,7 +506,7 @@ export default function TermsPage() {
           <div>
             <h3 className="text-sm font-bold text-foreground">14.2 By You</h3>
           </div>
-          <p>You may close your account at any time via support@xavorian.com. Closure takes effect once any outstanding Transactions, payment obligations, disputes, or investigations affecting your account have been resolved. This does not affect your rights under the Privacy Policy and Nigerian data protection law.</p>
+          <p>You may close your account at any time via info@xavorian.com. Closure takes effect once any outstanding Transactions, payment obligations, disputes, or investigations affecting your account have been resolved. This does not affect your rights under the Privacy Policy and Nigerian data protection law.</p>
           <div>
             <h3 className="text-sm font-bold text-foreground">14.3 Effect of Termination</h3>
           </div>
@@ -523,7 +523,7 @@ export default function TermsPage() {
           <div>
             <h3 className="text-sm font-bold text-foreground">15.1 Good-Faith Negotiation (30 Days)</h3>
           </div>
-          <p>Before commencing formal proceedings, a party should, where reasonably practicable, send a written dispute notice describing the dispute and the relief sought. Notices to Xavorian shall be sent to legal@xavorian.com. The parties shall attempt in good faith to resolve the dispute through negotiation for thirty (30) days after receipt of the notice. This procedure shall not prevent a party from seeking urgent interim relief, complying with a legal deadline, preserving evidence or exercising a statutory right where delay could materially prejudice that right. Failure to complete negotiations shall not bar a claim where applicable law permits the claim to proceed.</p>
+          <p>Before commencing formal proceedings, a party should, where reasonably practicable, send a written dispute notice describing the dispute and the relief sought. Notices to Xavorian shall be sent to info@xavorian.com. The parties shall attempt in good faith to resolve the dispute through negotiation for thirty (30) days after receipt of the notice. This procedure shall not prevent a party from seeking urgent interim relief, complying with a legal deadline, preserving evidence or exercising a statutory right where delay could materially prejudice that right. Failure to complete negotiations shall not bar a claim where applicable law permits the claim to proceed.</p>
           <div>
             <h3 className="text-sm font-bold text-foreground">15.2 Mediation</h3>
           </div>
@@ -568,7 +568,7 @@ export default function TermsPage() {
           <div>
             <h3 className="text-sm font-bold text-foreground">15.12 Notices</h3>
           </div>
-          <p>Legal notices to Xavorian: legal@xavorian.com. Support: support@xavorian.com. Urgent matters: +234 805 637 3583. Notices to you go to your registered email or by Platform posting. An email notice is deemed received twenty-four (24) hours after sending, absent a delivery failure notification.</p>
+          <p>Legal notices to Xavorian: info@xavorian.com. Support: info@xavorian.com. Urgent matters: +234 902 094 3827. Notices to you go to your registered email or by Platform posting. An email notice is deemed received twenty-four (24) hours after sending, absent a delivery failure notification.</p>
           <div>
             <h3 className="text-sm font-bold text-foreground">15.13 Relationship; No Agency</h3>
           </div>
@@ -589,8 +589,8 @@ export default function TermsPage() {
           <div className="space-y-2 rounded-2xl border border-border bg-muted p-6 text-sm text-muted-foreground">
             <p><strong className="font-semibold text-foreground">Entity:</strong> Xavorian Technology Company (RC-9912416), incorporated in the Federal Republic of Nigeria</p>
             <p><strong className="font-semibold text-foreground">Founder:</strong> Ezeani Chukwuebuka</p>
-            <p><strong className="font-semibold text-foreground">Legal &amp; Privacy Notices:</strong> <span className="font-semibold text-foreground">legal@xavorian.com</span> | <strong className="font-semibold text-foreground">Support:</strong> <span className="font-semibold text-foreground">support@xavorian.com</span></p>
-            <p><strong className="font-semibold text-foreground">Telephone / WhatsApp:</strong> <span className="font-semibold text-foreground">+234 805 637 3583</span> | <strong className="font-semibold text-foreground">Website:</strong> <span className="font-semibold text-foreground">https://xavorian.com</span></p>
+            <p><strong className="font-semibold text-foreground">Legal &amp; Privacy Notices:</strong> <span className="font-semibold text-foreground">info@xavorian.com</span> | <strong className="font-semibold text-foreground">Support:</strong> <span className="font-semibold text-foreground">info@xavorian.com</span></p>
+            <p><strong className="font-semibold text-foreground">Telephone / WhatsApp:</strong> <span className="font-semibold text-foreground">+234 902 094 3827</span> | <strong className="font-semibold text-foreground">Website:</strong> <span className="font-semibold text-foreground">https://xavorian.com</span></p>
             <p><strong className="font-semibold text-foreground">Coverage:</strong> Live across Nigeria, with listings in Lagos, Abuja, Ogun, Delta, Imo and more states every week.</p>
           </div>
           <div className="rounded-2xl border border-border bg-muted p-6 text-center text-sm font-medium text-foreground">

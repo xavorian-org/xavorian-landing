@@ -105,7 +105,7 @@ export const Nav = () => {
         {/* Desktop Actions */}
         <div className="flex items-center gap-4">
           <Link
-            href={`${MARKETPLACE_URL}/upload`}
+            href="/agents"
             className="hidden items-center text-[13.5px] font-medium text-[#52525B] transition-colors hover:text-[#7B2276] xl:inline-flex"
           >
             List a property
@@ -194,7 +194,7 @@ export const Nav = () => {
                     </Link>
                   ))}
                   <Link
-                    href={`${MARKETPLACE_URL}/upload`}
+                    href="/agents"
                     className="py-1 text-[13px] font-medium text-[#7B2276] transition-colors hover:text-[#141414]"
                   >
                     List a property

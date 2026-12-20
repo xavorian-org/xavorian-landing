@@ -2,12 +2,7 @@ import type { Metadata } from 'next';
 import { Hero } from '@/components/landing/Hero';
 import { FeaturedListings } from '@/components/landing/FeaturedListings';
 import { FEATURED_PROPERTIES } from '@/data/featuredListings';
-import { Gates } from '@/components/landing/Gates';
-import { Problem } from '@/components/landing/Problem';
-import { Showcase } from '@/components/landing/Showcase';
-import { ComparisonTable } from '@/components/landing/ComparisonTable';
 import { Locations } from '@/components/landing/Locations';
-import { PropertyMatches } from '@/components/landing/PropertyMatches';
 import { FaqTeaser } from '@/components/landing/FaqTeaser';
 import { FAQ_ITEMS } from '@/data/faqItems';
 import { FinalCta } from '@/components/landing/FinalCta';
@@ -25,7 +20,6 @@ import {
   organizationSchema,
   webSiteSchema,
   webApplicationSchema,
-  verificationServiceSchema,
   buildWebPageSchema,
   buildRealEstateListingItemList,
   buildFaqSchema,
@@ -34,24 +28,19 @@ import {
 
 export const metadata: Metadata = {
   title: {
-    absolute: 'Verified Properties for Sale & Rent in Nigeria | Xavorian',
+    absolute: 'Properties for Sale & Rent in Nigeria | Xavorian',
   },
   description:
-    'Browse 4-gate verified houses, apartments, and titled land for sale or rent across all 36 Nigerian states and Abuja FCT on Xavorian. Free for buyers.',
+    'Browse houses, apartments, and land for sale or rent in Nigeria. Compare asking prices and contact listers on Xavorian.',
   keywords: [
-    'Verified Properties for Sale & Rent in Nigeria',
-    'safest property website in Nigeria',
-    'verified real estate Nigeria',
+    'Properties for Sale & Rent in Nigeria',
     'houses for sale in Lagos',
     'houses for sale in Abuja',
     'apartments for rent in Nigeria',
     'land for sale in Nigeria with C of O',
-    'Bank-Name-Match real estate Nigeria',
-    'scam-free real estate Nigeria',
     'buy property in Nigeria from diaspora',
     'Xavorian Nigeria',
     'Xavorian Technology Company',
-    'verified C of O Nigeria',
   ],
   alternates: {
     canonical: BASE_URL,
@@ -60,9 +49,9 @@ export const metadata: Metadata = {
     },
   },
   openGraph: {
-    title: 'Verified Properties for Sale & Rent in Nigeria | Xavorian',
+    title: 'Properties for Sale & Rent in Nigeria | Xavorian',
     description:
-      'Every house, apartment, and plot of land on Xavorian passes pre-publication verification checks: government ID KYC, Bank-Name-Match via Paystack, and automated location and media audits. Free for buyers across all 36 states and Abuja FCT.',
+      'Browse houses, apartments, and land for sale or rent in Nigeria. Compare asking prices and contact listers on Xavorian.',
     url: BASE_URL,
     siteName: SITE_NAME,
     locale: 'en_NG',
@@ -72,7 +61,7 @@ export const metadata: Metadata = {
         url: DEFAULT_OG_IMAGE,
         width: DEFAULT_OG_IMAGE_WIDTH,
         height: DEFAULT_OG_IMAGE_HEIGHT,
-        alt: 'Verified Properties for Sale & Rent in Nigeria | Xavorian',
+        alt: 'Properties for Sale & Rent in Nigeria | Xavorian',
         type: DEFAULT_OG_IMAGE_TYPE,
       },
     ],
@@ -81,9 +70,9 @@ export const metadata: Metadata = {
     card: 'summary_large_image',
     site: '@xavorianxyz',
     creator: '@xavorianxyz',
-    title: 'Verified Properties for Sale & Rent in Nigeria | Xavorian',
+    title: 'Properties for Sale & Rent in Nigeria | Xavorian',
     description:
-      'Browse 4-gate verified homes, apartments, and C of O land for sale or rent across all 36 Nigerian states and Abuja FCT. Free for buyers and tenants.',
+      'Browse houses, apartments, and land for sale or rent in Nigeria. Compare asking prices and contact listers on Xavorian.',
     images: [DEFAULT_OG_IMAGE],
   },
   robots: {
@@ -102,9 +91,9 @@ export const metadata: Metadata = {
 const webPageSchema = buildWebPageSchema({
   url: BASE_URL,
   id: SCHEMA_IDS.webpage,
-  name: 'Verified Properties for Sale & Rent in Nigeria | Xavorian',
+  name: 'Properties for Sale & Rent in Nigeria | Xavorian',
   description:
-    'Nigeria’s verified real estate marketplace operated by Xavorian Technology Company (CAC RC-9912416), featuring 4-gate pre-publication verification and Bank-Name-Match payouts via Paystack across all 36 states and Abuja FCT.',
+    'Browse houses, apartments, and land for sale or rent in Nigeria. Compare asking prices and contact listers on Xavorian.',
   datePublished: '2025-06-01',
   dateModified: LAST_UPDATED_ISO,
   speakableSelectors: ['.aeo-summary', '.aeo-passage'],
@@ -133,7 +122,6 @@ export default function LandingPage() {
           webSiteSchema,
           webPageSchema,
           webApplicationSchema,
-          verificationServiceSchema,
           featuredListingsSchema,
           faqSchema,
           breadcrumbSchema,
@@ -141,12 +129,7 @@ export default function LandingPage() {
       />
       <Hero />
       <FeaturedListings />
-      <Gates />
-      <Problem />
-      <Showcase />
-      <ComparisonTable />
       <Locations />
-      <PropertyMatches />
       <FaqTeaser />
       <FinalCta />
     </>

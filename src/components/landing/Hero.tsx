@@ -18,22 +18,10 @@ const INTENT_TABS: { id: IntentTab; label: string; placeholder: string }[] = [
 const QUICK_CORRIDORS = ['Lagos', 'Abuja', 'Lekki', 'Ikeja', 'Benin City', 'Asaba', 'Owerri'];
 
 const TRUST_METRICS = [
-  {
-    term: '4 Gates',
-    detail: 'ID, bank match, title scan, and audit before publication',
-  },
-  {
-    term: '36 States + FCT',
-    detail: 'Verified homes, rentals, and titled land nationwide',
-  },
-  {
-    term: '₦0 for Buyers',
-    detail: 'Free to browse, inspect records, and contact sellers',
-  },
-  {
-    term: 'Bank-Name Match',
-    detail: 'Recipient name checks on supported Paystack payments',
-  },
+  { term: 'Find a property', detail: 'Search homes, rentals, and land' },
+  { term: 'Free to browse', detail: 'Compare asking prices and contact listers' },
+  { term: 'Title details', detail: 'Seller disclosures are not legal verification' },
+  { term: 'Arrange a viewing', detail: 'Inspect in person before making a decision' },
 ];
 
 export const Hero = () => {
@@ -70,23 +58,19 @@ export const Hero = () => {
             </div>
 
             <h1 className="mt-5 font-serif text-[2.625rem] font-normal not-italic leading-[1.03] tracking-[-0.02em] text-[#141414] sm:text-[3.5rem] lg:text-[4.15rem]">
-              Verified homes, rentals, and land across Nigeria.
+              Find homes, rentals, and land across Nigeria.
             </h1>
 
             {/* Front-Loaded AEO Direct Definition (~52 words, zero em-dashes) */}
             <p className="aeo-summary mt-5 max-w-[54ch] text-[15.5px] leading-[1.65] text-[#52525B] sm:text-[16.5px]">
-              <strong className="font-semibold text-foreground">Xavorian</strong> is Nigeria&apos;s verified
-              real estate marketplace. Every house, apartment, and plot of land goes through pre-publication
-              verification before going live: government ID and liveness KYC, bank-account name
-              matching, and automated location and media checks. Buyers and tenants browse
-              free across all 36 states and Abuja FCT.
+              <strong className="font-semibold text-foreground">Xavorian</strong> is a Nigerian property marketplace. Browse listings, compare asking prices, and contact listers to arrange a viewing. Ask for title details and check them independently before paying.
             </p>
 
             {/* Architectural Search Console */}
             <form
               onSubmit={handleSearch}
               role="search"
-              aria-label="Search verified Nigerian properties"
+              aria-label="Search Nigerian properties"
               className="mt-8 rounded-xl border border-[#DCD8CA] bg-[#FFFFFF] shadow-elevated"
             >
               {/* Intent Underline Tabs */}
@@ -162,7 +146,7 @@ export const Hero = () => {
                 {/* eslint-disable-next-line @next/next/no-img-element */}
                 <img
                   src={heroPrimary.image}
-                  alt={`${heroPrimary.title} in ${heroPrimary.city}, ${heroPrimary.state}, verified on Xavorian`}
+                  alt={`${heroPrimary.title} in ${heroPrimary.city}, ${heroPrimary.state}, listed on Xavorian`}
                   width={960}
                   height={600}
                   fetchPriority="high"
@@ -199,7 +183,7 @@ export const Hero = () => {
                     {/* eslint-disable-next-line @next/next/no-img-element */}
                     <img
                       src={prop.image}
-                      alt={`${prop.title} in ${prop.city}, ${prop.state}, verified on Xavorian`}
+                      alt={`${prop.title} in ${prop.city}, ${prop.state}, listed on Xavorian`}
                       width={480}
                       height={300}
                       className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-[1.03]"
